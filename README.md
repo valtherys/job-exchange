@@ -111,7 +111,7 @@ Linux / macOS:
 Windows:
 
 ```bat
-gradlew.bat assembleDebug
+./gradlew.bat assembleDebug
 ```
 
 ## 👩‍💻 Team
