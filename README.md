@@ -42,6 +42,9 @@ Repository
  ↓
 Data source
 ```
+The project contains a single Gradle module:
+
+```app```
 
 Main layers:
 
@@ -111,7 +114,7 @@ Linux / macOS:
 Windows:
 
 ```bat
-gradlew.bat assembleDebug
+./gradlew.bat assembleDebug
 ```
 
 ## 👩‍💻 Team
